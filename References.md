@@ -6,12 +6,18 @@
 * [The Architecture of Open Source Applications - The Bourne-Again Shell](https://aosabook.org/en/v1/bash.html)
 * [AOSA (ja)](http://m-takagi.github.io/aosa-ja/)
 
+<br>
+
 ## minishell
 * PR参考
   - https://github.com/ToYeah/42_minishell
 
+<br>
+
 ## git
 * [Git コマンドリファレンス](https://tracpath.com/docs/)
+
+<br>
 
 ## GitHub Actions
 * [GitHub Docs](https://docs.github.com/ja/actions)
