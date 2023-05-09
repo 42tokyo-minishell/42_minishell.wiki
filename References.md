@@ -1,8 +1,21 @@
 # References
 
+## bash
 * `man bash`
 * [Bash Reference Manual](https://www.gnu.org/software/bash/manual/bash.html)
 * [The Architecture of Open Source Applications - The Bourne-Again Shell](https://aosabook.org/en/v1/bash.html)
 * [AOSA (ja)](http://m-takagi.github.io/aosa-ja/)
+
+## minishell
 * PR参考
   - https://github.com/ToYeah/42_minishell
+
+## git
+* [Git コマンドリファレンス](https://tracpath.com/docs/)
+
+## GitHub Actions
+* [GitHub Docs](https://docs.github.com/ja/actions)
+* [GitHub Actions のベストプラクティス](https://zenn.dev/snowcait/scraps/9d9c47dc4d0414)
+* [GitHub Actions を理解する](https://docs.github.com/ja/actions/learn-github-actions/understanding-github-actions)
+* [buts core](https://github.com/bats-core/bats-core)
+* [Batsを使ったシェルスクリプトのテスト](https://rcmdnk.com/blog/2019/10/11/computer-github-bash/)
