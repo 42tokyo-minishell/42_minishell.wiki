@@ -23,5 +23,5 @@
 * [GitHub Docs](https://docs.github.com/ja/actions)
 * [GitHub Actions のベストプラクティス](https://zenn.dev/snowcait/scraps/9d9c47dc4d0414)
 * [GitHub Actions を理解する](https://docs.github.com/ja/actions/learn-github-actions/understanding-github-actions)
-* [buts core](https://github.com/bats-core/bats-core)
+* [bats core](https://github.com/bats-core/bats-core)
 * [Batsを使ったシェルスクリプトのテスト](https://rcmdnk.com/blog/2019/10/11/computer-github-bash/)
