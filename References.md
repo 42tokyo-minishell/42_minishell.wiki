@@ -6,6 +6,9 @@
 * [The Architecture of Open Source Applications - The Bourne-Again Shell](https://aosabook.org/en/v1/bash.html)
 * [AOSA (ja)](http://m-takagi.github.io/aosa-ja/)
 
+## readline
+* [GNU Readline Library](https://tiswww.case.edu/php/chet/readline/readline.html)
+
 <br>
 
 ## minishell
