@@ -33,5 +33,24 @@
 
 <br>
 
+## rebase
+```
+何個か前の commit 内容を変更したい時
+git log --oneline
+
+# 変更したい commit の 1個以上前を選んで
+git rebase -i HEAD~2(先頭から何個前か) or [onelineの左のhash]
+
+# 変更したい commit の左を edit にするだけして閉じる
+
+# コードの内容を変更する、commit message を変更する
+git commit --amend
+
+git add [addするやつ]
+git rebase --continue
+git push -f origin [branchname]
+
+```
+
 ## Ref
 - [Git コマンドリファレンス](https://tracpath.com/docs/)
