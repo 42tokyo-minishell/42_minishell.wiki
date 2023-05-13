@@ -35,7 +35,7 @@
 
 ## rebase
 * 何個か前の commit 内容を変更したい時
-  ```
+  ```shell
   git log --oneline
   
   # 変更したい commit の 1個以上前を選んで
