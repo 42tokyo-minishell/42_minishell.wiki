@@ -5,6 +5,7 @@
 * [Bash Reference Manual](https://www.gnu.org/software/bash/manual/bash.html)
 * [The Architecture of Open Source Applications - The Bourne-Again Shell](https://aosabook.org/en/v1/bash.html)
 * [AOSA (ja)](http://m-takagi.github.io/aosa-ja/)
+* [bash](https://github.com/bminor/bash)
 
 ## readline
 * [GNU Readline Library](https://tiswww.case.edu/php/chet/readline/readline.html)
