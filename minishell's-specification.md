@@ -1,6 +1,7 @@
 ## builtin command
 ### echo
 - 対応
+  - `-n` : `-n`, `-nnn`, `-n -n -n`
 - 未対応
 
 ### env
