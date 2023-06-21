@@ -2,15 +2,15 @@
 ### cd
 
 ### echo ([PR #59](https://github.com/habvi/42_minishell/pull/59#issue-1727790466))
-- option なし
-- option あり
+- option なし, 引数ありなし
+- option あり, 引数ありなし
   - `-n` : `-n`, `-nnn`, `-n -n -n`
 - 未対応
   - error 系(対応予定)
 
 ### env
-- 引数あり: error
-- stdout environ : `key=value\n`
+- 引数なし : stdout environ `key=value\n`
+- 引数あり : error
 - 未対応
   - exit status 126,127 の違い(対応検討)
 
@@ -25,7 +25,8 @@
 ### pwd
 
 ### unset
-- an invalid option (error all options)
+- 引数なし
+- 引数あり : error (a valid & an invalid option)
 - 未対応
   - a NAME is read-only
 
