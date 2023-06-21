@@ -6,7 +6,9 @@
 
 ### env
 - 対応
+  - stdout 環境変数 : `key=value\n`
 - 未対応
+  - exit status 126,127 の違い(対応検討)
 
 ### exit
 - 対応
