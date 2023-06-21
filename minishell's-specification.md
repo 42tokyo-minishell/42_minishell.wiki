@@ -16,6 +16,7 @@
 - 引数あり
   - [Issue #77](https://github.com/habvi/42_minishell/pull/77#issue-1730004526)
 - 未対応
+  - non-interactive mode 時の prompt,`exit` 出力 (対応検討)
 
 ### unset
 - an invalid option (error all options)
