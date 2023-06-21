@@ -1,22 +1,24 @@
 ## builtin command
 ### echo
-- 対応
+- option なし
+- option あり
   - `-n` : `-n`, `-nnn`, `-n -n -n`
 - 未対応
+  - error 系(対応予定)
 
 ### env
-- 対応
-  - stdout 環境変数 : `key=value\n`
+- stdout environ : `key=value\n`
 - 未対応
   - exit status 126,127 の違い(対応検討)
 
 ### exit
-- 対応
+- 引数なし
+- 引数あり
+  - [Issue #77](https://github.com/habvi/42_minishell/pull/77#issue-1730004526)
 - 未対応
 
 ### unset
-- 対応
-  - an invalid option (error all options)
+- an invalid option (error all options)
 - 未対応
   - a NAME is read-only
 
