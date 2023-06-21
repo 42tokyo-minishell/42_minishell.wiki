@@ -1,5 +1,5 @@
 ## builtin command
-### echo ([Issue #59](https://github.com/habvi/42_minishell/pull/59#issue-1727790466))
+### echo ([PR #59](https://github.com/habvi/42_minishell/pull/59#issue-1727790466))
 - option なし
 - option あり
   - `-n` : `-n`, `-nnn`, `-n -n -n`
