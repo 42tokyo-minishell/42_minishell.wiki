@@ -1,4 +1,6 @@
 ## builtin command
+### cd
+
 ### echo ([PR #59](https://github.com/habvi/42_minishell/pull/59#issue-1727790466))
 - option なし
 - option あり
@@ -12,11 +14,15 @@
 - 未対応
   - exit status 126,127 の違い(対応検討)
 
-### exit ([Issue #77](https://github.com/habvi/42_minishell/pull/77#issue-1730004526))
+### exit ([PR #77](https://github.com/habvi/42_minishell/pull/77#issue-1730004526))
 - 引数なし
 - 引数あり : 個数や引数の種類によっては error
 - 未対応
   - non-interactive mode 時の prompt,`exit` 出力 (対応検討)
+
+### export
+
+### pwd
 
 ### unset
 - an invalid option (error all options)
@@ -31,5 +37,9 @@
   - mallocエラー
      - main終了時にenv->hashをfree 
 
+## pipe ([PR #48](https://github.com/habvi/42_minishell/pull/48#issue-1719245625))
+- 複数コマンドの独立実行
+- 未対応
+  - 先頭と末尾の `|` (要対応)
 
 
