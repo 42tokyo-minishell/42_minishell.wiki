@@ -7,4 +7,8 @@
   - 未対応
      - `$_`
      - `unset` : given or a NAME is read-only
+  - mallocエラー
+     - main終了時にenv->hashをfree 
+
+
 
