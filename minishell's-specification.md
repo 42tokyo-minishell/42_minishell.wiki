@@ -10,7 +10,7 @@
 - 検討中
   - `--` : signify the end of the options
 
-### env
+### env ([PR #151](https://github.com/habvi/42_minishell/pull/151#issue-1767434414))
 - 引数なし : stdout environ `key=value\n` (value が NULL なら表示しない)
 - 引数あり : error
 - 未対応
