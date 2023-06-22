@@ -16,7 +16,7 @@
 - 未対応
   - exit status 126,127 の違い(対応検討)
 - 検討中
-  - `--`
+  - `--` : signify the end of the options
 
 ### exit ([PR #77](https://github.com/habvi/42_minishell/pull/77#issue-1730004526))
 - 引数なし
@@ -24,7 +24,7 @@
 - 未対応
   - non-interactive mode 時の prompt,`exit` 出力 (対応検討)
 - 検討中
-  - `--`
+  - `--` : signify the end of the options
 
 ### export
 
@@ -36,7 +36,7 @@
 - 未対応
   - a NAME is read-only
 - 検討中
-  - `--`
+  - `--` : signify the end of the options
 
 ## 環境変数
   - 対応
