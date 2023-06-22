@@ -27,6 +27,11 @@
   - `--` : signify the end of the options
 
 ### export
+- option
+  - 全てのoptionがinvalid
+- 未対応
+  - `-a`
+
 
 ### pwd
 
