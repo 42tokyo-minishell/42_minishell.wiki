@@ -38,6 +38,8 @@
 - 検討中
   - `--` : signify the end of the options
 
+<hr>
+
 ## 環境変数
   - 対応
 
@@ -45,6 +47,8 @@
      - `$_`
   - mallocエラー
      - main終了時にenv->hashをfree 
+
+<hr>
 
 ## pipe ([PR #48](https://github.com/habvi/42_minishell/pull/48#issue-1719245625))
 - 複数コマンドの独立実行
