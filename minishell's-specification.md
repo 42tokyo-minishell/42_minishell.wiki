@@ -8,7 +8,7 @@
 - 未対応
   - error 系(対応予定)
 - 検討中
-  - `--`
+  - `--` : signify the end of the options
 
 ### env
 - 引数なし : stdout environ `key=value\n`
