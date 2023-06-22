@@ -28,6 +28,7 @@
 
 ### export ([PR #155](https://github.com/habvi/42_minishell/pull/155#issue-1769070554))
 - 引数なし : sort key, stdout environ `key=value\n` (する)
+- 引数あり : `key=value` -> set, `key+=value` -> join
 - option
   - 全てのoptionがinvalid
 - 未対応
