@@ -26,7 +26,7 @@
 - 検討中
   - `--` : signify the end of the options
 
-### export
+### export ([PR #155](https://github.com/habvi/42_minishell/pull/155#issue-1769070554))
 - 引数なし : sort key, stdout environ `key=value\n` (する)
 - option
   - 全てのoptionがinvalid
