@@ -11,7 +11,7 @@
   - `--` : signify the end of the options
 
 ### env
-- 引数なし : stdout environ `key=value\n`
+- 引数なし : stdout environ `key=value\n` (value が NULL なら表示しない)
 - 引数あり : error
 - 未対応
   - exit status 126,127 の違い(対応検討)
@@ -27,6 +27,7 @@
   - `--` : signify the end of the options
 
 ### export
+- 引数なし : sort key, stdout environ `key=value\n` (する)
 - option
   - 全てのoptionがinvalid
 - 未対応
