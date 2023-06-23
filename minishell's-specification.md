@@ -64,5 +64,5 @@
 
 ---
 ## mallocエラー
-ft_abort() が呼ばれる。exit(134)
-SIGABORT を送る、に変更する(する)
+- ft_abort() が呼ばれる。exit(134)  
+- SIGABORT を送る、に変更する(する)
