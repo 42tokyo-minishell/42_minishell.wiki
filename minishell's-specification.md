@@ -1,5 +1,5 @@
 ## builtin command
-### cd
+### cd ()
 
 ### echo ([PR #59](https://github.com/habvi/42_minishell/pull/59#issue-1727790466))
 - option なし, 引数ありなし
@@ -37,7 +37,7 @@
   - `\` を付与して表示
   - sort 高速化
 
-### pwd
+### pwd ()
 
 ### unset
 - 引数なし
@@ -66,4 +66,4 @@
 ## mallocエラー
 - ft_abort() が呼ばれる。簡易的に exit(134) : 128+SIGABRT
 - 検討中
-  - SIGABRT を送りたいが `getpid()` 使用禁止なので、linux のみ対応の `/proc/self/stat` を使って無理矢理作るかどうか。
+  - SIGABRT を送りたいが `getpid()` 使用禁止なので、linux のみ対応として `/proc/self/stat` を使って無理矢理作るかどうか。
