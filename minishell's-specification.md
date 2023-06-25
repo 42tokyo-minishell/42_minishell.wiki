@@ -64,5 +64,6 @@
 
 ---
 ## mallocエラー
-- ft_abort() が呼ばれる。exit(134)  
-- SIGABORT を送る、に変更する(する)
+- ft_abort() が呼ばれる。簡易的に exit(134) : 128+SIGABRT
+- 検討中
+  - SIGABRT を送りたいが `getpid()` 使用禁止なので、linux のみ対応の `/proc/self/stat` を使って無理矢理作るかどうか。
