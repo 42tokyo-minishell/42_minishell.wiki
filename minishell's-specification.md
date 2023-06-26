@@ -37,7 +37,7 @@
   - `\` を付与して表示
   - sort 高速化
 
-### pwd ()
+### pwd ([Issue#163](https://github.com/habvi/42_minishell/issues/163#issue-1771655124))
 - 引数なし : cwd を stdout に表示
 - 引数あり
   - invalid option : error
