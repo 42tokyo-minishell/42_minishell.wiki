@@ -38,6 +38,12 @@
   - sort 高速化
 
 ### pwd ()
+- 引数なし : cwd を stdout に表示
+- 引数あり
+  - invalid option : error
+  - valid option : cwd を stdout に表示
+- 検討中
+  - symbolic link (cd と一緒に？)
 
 ### unset
 - 引数なし
