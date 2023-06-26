@@ -46,7 +46,7 @@
   - linux : 正常終了(0)
   - macOS : error (未対応)
 - cwd が削除された時
-
+  - cwd を stdout に表示 (これから)
 - 検討中
   - symbolic link (cd と一緒に？)
 
