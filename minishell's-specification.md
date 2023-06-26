@@ -42,6 +42,11 @@
 - 引数あり
   - invalid option : error
   - valid option : cwd を stdout に表示
+- dir の権限がない時
+  - linux : 正常終了(0)
+  - macOS : error (未対応)
+- cwd が削除された時
+
 - 検討中
   - symbolic link (cd と一緒に？)
 
