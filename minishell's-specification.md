@@ -32,7 +32,7 @@
 - option
   - 全てのoptionがinvalid
 - 未対応
-  - `-a`
+  - `-a` -> invalid option
 - 検討中
   - `\` を付与して表示
   - sort 高速化
