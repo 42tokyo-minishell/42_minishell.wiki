@@ -69,7 +69,8 @@
   - getcwd() 失敗 : env から key=PWD を削除
 - OLDPWD
   - OLDPWD が env にある
-    - env から OLDPWD を削除 : EACCES (directory のアクセス権限がない) 以外のエラー
+    - EACCES (directory のアクセス権限がない) 以外のエラー
+      - env から OLDPWD を削除
   - OLDPWD が env にない
     - env に OLDPWD を set
 - 未対応
