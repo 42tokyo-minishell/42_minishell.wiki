@@ -40,7 +40,7 @@
 ### pwd ([Issue#163](https://github.com/habvi/42_minishell/issues/163#issue-1771655124))
 - 引数なし : cwd を stdout に表示
 - 引数あり
-  - not option　　: cwd を stdout に表示
+  - not option : cwd を stdout に表示
   - valid option : cwd を stdout に表示
   - invalid option : error
 - dir の権限がない時
