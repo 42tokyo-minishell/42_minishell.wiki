@@ -65,7 +65,7 @@
 
 ## 環境変数
 - PWD
-  - getcwd() 成功 : (PWD, pwd_path) を env に set
+  - getcwd() 成功 : `PWD=pwd_path` を env に set
   - getcwd() 失敗 : env から key=PWD を削除
 - OLDPWD
   - OLDPWD が env にある
