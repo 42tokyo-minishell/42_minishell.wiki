@@ -40,13 +40,17 @@
 ### pwd ([Issue#163](https://github.com/habvi/42_minishell/issues/163#issue-1771655124))
 - 引数なし : cwd を stdout に表示
 - 引数あり
-  - invalid option : error
+  - not option　　: cwd を stdout に表示
   - valid option : cwd を stdout に表示
+  - invalid option : error
 - dir の権限がない時
   - linux : 正常終了(0)
-  - macOS : error (未対応)
+  - macOS
+    * pwdを保持している場合 : 正常終了(0)
+    * pwdを保持していない場合 : error(1)
 - cwd が削除された時
-  - cwd を stdout に表示 (これから)
+  * pwdを保持している場合 : 正常終了(0)
+  * pwdを保持していない場合 : error(1)
 - 検討中
   - symbolic link (cd と一緒に？)
 
