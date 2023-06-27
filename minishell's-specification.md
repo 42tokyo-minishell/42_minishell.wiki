@@ -64,10 +64,16 @@
 <hr>
 
 ## 環境変数
-  - 対応
-
-  - 未対応
-     - `$_`
+- PWD
+  - getcwd() 成功 : (PWD, pwd_path) を env に set
+  - getcwd() 失敗 : env から key=PWD を削除
+- OLDPWD
+  - OLDPWD が env にある
+    - env から OLDPWD を削除 : EACCES (directory のアクセス権限がない) 以外のエラー
+  - OLDPWD が env にない
+    - env に OLDPWD を set
+- 未対応
+  - `$_`
 
 <hr>
 
