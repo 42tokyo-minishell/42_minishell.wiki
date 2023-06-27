@@ -24,13 +24,14 @@
 - 未対応
   - non-interactive mode 時の prompt,`exit` 出力 (対応検討)
 - 検討中
-  - `--` : signify the end of the options
+  - `--` : signify the end of the options (やる)
 
 ### export ([PR #155](https://github.com/habvi/42_minishell/pull/155#issue-1769070554))
 - 引数なし : sort key, stdout environ `key=value\n` (する)
 - 引数あり : `key=value` -> set, `key+=value` -> join
 - option
   - 全てのoptionがinvalid
+- `--` : signify the end of the options
 - 未対応
   - `-a` -> invalid option
 - 検討中
@@ -51,16 +52,16 @@
 - cwd が削除された時
   * pwdを保持している場合 : 正常終了(0)
   * pwdを保持していない場合 : error(1)
+- `--` : signify the end of the options
 - 検討中
   - symbolic link (cd と一緒に？)
 
 ### unset
 - 引数なし
 - 引数あり : error (a valid & an invalid option)
+- `--` : signify the end of the options
 - 未対応
   - a NAME is read-only
-- 検討中
-  - `--` : signify the end of the options
 
 <hr>
 
