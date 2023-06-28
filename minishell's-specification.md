@@ -87,6 +87,7 @@
     - env に OLDPWD を set
 - 未対応
   - `$_`
+  - readonly
 
 <hr>
 
