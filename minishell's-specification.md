@@ -1,14 +1,14 @@
 ## builtin command
 ### cd ([PR#175](https://github.com/habvi/42_minishell/pull/175#issue-1777300729))
-- option なし
-  - 引数 1 個
-    - 有効な directory : 移動する
-      - `-` : `OLDPWD` に移動
-    - 無効な directory : error
-  - 引数 1 個以上
-    - error
 - option あり
   - error
+- option なし
+  - 引数 1 個以上
+    - error
+  - 引数 1 個
+    - 無効な directory : error
+    - 有効な directory : 移動する
+      - `-` : `OLDPWD` に移動
 - `--` : signify the end of the options
 - 検討中
   - `~` : HOME だが `/etc/passwd` に探しに行ってる
