@@ -10,6 +10,9 @@
 ## readline
 * [GNU Readline Library](https://tiswww.case.edu/php/chet/readline/readline.html)
 
+## posix
+* [cd](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/cd.html)
+
 <br>
 
 ## minishell
