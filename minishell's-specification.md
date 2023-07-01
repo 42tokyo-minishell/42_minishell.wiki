@@ -19,6 +19,7 @@
   - `-n` : `-n`, `-nnn`, `-n -n -n`
 - 未対応
   - error 系(対応予定)
+  - `$-` : bash の option を表示するが、未対応。
 
 ### env ([PR #151](https://github.com/habvi/42_minishell/pull/151#issue-1767434414))
 - 引数なし : stdout environ `key=value\n` (value が NULL なら表示しない)
