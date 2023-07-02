@@ -74,7 +74,7 @@
 - 未対応
   - a NAME is read-only
 
-### declare(隠しcommand... [Issue #186](https://github.com/habvi/42_minishell/issues/186#issue-1783531638))
+### declare(隠しcommand... [Issue #186](https://github.com/habvi/42_minishell/issues/186#issue-1783531638), [#191](https://github.com/habvi/42_minishell/pull/191#issue-1783866697))
 - option なし
 - option
   - `-p` : 属性付きで shell 変数と環境変数を一覧表示
