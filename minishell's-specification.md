@@ -97,7 +97,7 @@
     - env に OLDPWD を set
 - 未対応
   - `$_`
-  - readonly
+  - readonly などの`x`以外の属性
 
 <hr>
 
