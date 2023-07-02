@@ -74,6 +74,15 @@
 - 未対応
   - a NAME is read-only
 
+### declare(隠しcommand... [Issue #186](https://github.com/habvi/42_minishell/issues/186#issue-1783531638))
+- option なし
+- option
+  - `-p` : 属性付きで shell 変数と環境変数を一覧表示
+    - `--` : shell variables
+    - `-x` : environment variables
+  - `-x` : env属性を付与
+  - `+x` : env属性を削除
+
 <hr>
 
 ## 環境変数
