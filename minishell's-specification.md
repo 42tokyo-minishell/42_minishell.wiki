@@ -11,7 +11,7 @@
       - `-` : `OLDPWD` に移動
 - `--` : signify the end of the options
 - 検討中
-  - `~` : HOME だが `/etc/passwd` に探しに行ってる
+  - `~` : HOME だが `/etc/passwd` に探しに行ってる(のは起動時だけ)。expansion 実装後、HOME展開で対応。
 
 ### echo ([PR #59](https://github.com/habvi/42_minishell/pull/59#issue-1727790466))
 - option なし, 引数ありなし
