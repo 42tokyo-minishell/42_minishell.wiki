@@ -105,7 +105,7 @@
 <hr>
 
 ## tokenize
-- `|` : pipw
+- `|` : pipe
 - `<` : redirect-in
 - `<<` : redirect-heredoc
 - `>` : redirect-out
@@ -113,7 +113,7 @@
 - `" ", ' '` : quote 
   - 閉じてない : error
 - `&&, ||` : and, or
-- `( )` : parenthesis
+- `( )` : sub shell としての parenthesis
   - whitespace が 1個以上間にある
   - 閉じてない : error
 - 未対応
@@ -123,6 +123,7 @@
   - `|`
     - 3個以上 : error
   - `()`
+    - `a=("a", "b", "c")` のような配列宣言用の括弧 : ただの文字列
     - `((` や `))` のような2個以上の連続した括弧 : error
 
 <hr>
