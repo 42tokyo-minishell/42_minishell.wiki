@@ -12,6 +12,7 @@
 - `--` : signify the end of the options
 - 検討中
   - `~` : HOME だが `/etc/passwd` に探しに行ってる(のは起動時だけ)。expansion 実装後、HOME展開で対応。
+- 未対応
   - `An absolute pathname of the current working directory. If an application sets or unsets the value of PWD, the behavior of pwd is unspecified. `
     - [POSIX-PWD](https://pubs.opengroup.org/onlinepubs/9699919799/)
 
