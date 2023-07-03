@@ -53,7 +53,7 @@
 - 未対応
   - `-a` -> invalid option
 - 検討中
-  - `\` を付与して表示
+  - `\` を付与して表示 → PDFに解釈しないとあるのでしなさそう
   - sort 高速化
 
 ### pwd ([PR#168](https://github.com/habvi/42_minishell/pull/168#issue-1775029017))
