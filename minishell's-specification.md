@@ -105,10 +105,15 @@
 <hr>
 
 ## tokenize
-- `" ", ' '` quote
+- `|` : pipw
+- `<` : redirect-in
+- `<<` : redirect-heredoc
+- `>` : redirect-out
+- `>>` : redirect-out-append
+- `" ", ' '` : quote 
   - 閉じてない : error
-- `&&, ||`
-- `( )`
+- `&&, ||` : and, or
+- `( )` : parenthesis
   - whitespace が 1個以上間にある
   - 閉じてない : error
 - 未対応
