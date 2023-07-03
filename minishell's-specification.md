@@ -11,6 +11,8 @@
       - `-` : `OLDPWD` に移動
 - `--` : signify the end of the options
 - `/, //, ///, ////..`
+- permissionがない
+- currentが削除
 - 検討中
   - `~` : HOME だが `/etc/passwd` に探しに行ってる(のは起動時だけ)。expansion 実装後、HOME展開で対応。
 - 未対応
