@@ -132,6 +132,14 @@
 <hr>
 
 ## parse ([Issue#199](https://github.com/habvi/42_minishell/issues/199#issue-1787525787))
+- minishell 用に決めた BNF を元に AST(抽象構文木) を構築。
+  - 参考 :[低レイヤを知りたい人のためのCコンパイラ作成入門](https://www.sigbus.info/compilerbook#%E5%86%8D%E5%B8%B0%E4%B8%8B%E9%99%8D%E6%A7%8B%E6%96%87%E8%A7%A3%E6%9E%90)
+  - syntax error
+    - エラー出力して終了
+    - bash と挙動が少し異なる
+- 未対応
+  - command の最後が閉じてない `", '` でも入力を受け付ける
+
 
 ## heredoc ([PR#202](https://github.com/habvi/42_minishell/pull/202#issue-1791760024))
 
