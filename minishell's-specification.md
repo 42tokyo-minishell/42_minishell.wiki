@@ -131,7 +131,10 @@
 
 <hr>
 
-## parse
+## parse ([PR#201](https://github.com/habvi/42_minishell/pull/201#issue-1788849718))
+
+## heredoc ([PR#202](https://github.com/habvi/42_minishell/pull/202#issue-1791760024))
+
 <hr>
 
 ## expansion
