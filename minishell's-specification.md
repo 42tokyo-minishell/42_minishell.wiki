@@ -13,9 +13,8 @@
 - `/, //, ///, ////..`
 - permissionがない
 - currentが削除
-- 検討中
-  - `~` : HOME だが `/etc/passwd` に探しに行ってる(のは起動時だけ)。expansion 実装後、HOME展開で対応。
 - 未対応
+  - `~` : HOME だが `/etc/passwd` に探しに行ってる(のは起動時だけ)。するならHOME展開。cd `~ + 何か`で bash がセグフォする…
   - PWD を set or unset した場合
     - `An absolute pathname of the current working directory. If an application sets or unsets the value of PWD, the behavior of pwd is unspecified. `
     - [POSIX-PWD](https://pubs.opengroup.org/onlinepubs/9699919799/)
