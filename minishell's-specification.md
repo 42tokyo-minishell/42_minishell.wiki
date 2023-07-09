@@ -175,6 +175,9 @@
 - 環境変数を引き継いで子プロセスで実行
 - `( ( ) )` space 空けで subshell のネスト
 
+## search PATH
+
+
 ---
 ## mallocエラー
 - ft_abort() が呼ばれる。簡易的に exit(134) : 128+SIGABRT
