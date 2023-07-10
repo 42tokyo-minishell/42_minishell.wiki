@@ -179,7 +179,9 @@
 - `( ( ) )` space 空けで subshell のネスト
 
 ## search PATH
-
+- 環境変数 PATH の value を `:` 区切りで検索しに行く
+- permission がない
+  - 1 周目全部見て hit しなければ 2 周目？最初のエラーが出る
 
 ---
 ## mallocエラー
