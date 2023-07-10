@@ -14,7 +14,8 @@
 - permissionがない
 - currentが削除
 - CDPATH ([PR#216](https://github.com/habvi/42_minishell/pull/216#issuecomment-1628874995))
-  - 
+  - CDPATH が環境変数にあれば検索しにいく
+  - なければ current を検索する
 - 未対応
   - `~` : HOME だが `/etc/passwd` に探しに行ってる(のは起動時だけ)。するならHOME展開。cd `~ + 何か`で bash がセグフォする…
   - PWD を set or unset した場合
