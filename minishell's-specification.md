@@ -156,6 +156,9 @@
 - `$`+`NULL` : $ という1文字
 - `$` + `_` : `$_`に変換 (`$`+`無効なkey`;`$+++`などと同様)
 - quote で囲まれてる時の挙動、前後と結合してる時の挙動。
+- word splitting
+  - export, (declare) : key=value の kye だけ quote されてなかったら word split する
+  - それ以外 : quote されてなかったら word split する
 - 未対応
   - `$$` : getpid() が使えないので
   - `$` + `word以外`
