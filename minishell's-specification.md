@@ -144,6 +144,7 @@
 
 ## heredoc `<<` ([PR#202](https://github.com/habvi/42_minishell/pull/202#issue-1791760024))
 - parse error がなかったらコマンド実行前に heredoc だけ実行
+- 複数実行
 - 未対応
   - bash は `||, &&` と `( )` の時で parse error を出すタイミングが違くて、parse error でも heredoc だけ実行したりする。
 
