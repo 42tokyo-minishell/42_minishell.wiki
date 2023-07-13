@@ -142,12 +142,6 @@
 - 未対応
   - command の最後が閉じてない `", '` でも入力を受け付ける
 
-## heredoc `<<` ([PR#202](https://github.com/habvi/42_minishell/pull/202#issue-1791760024))
-- parse error がなかったらコマンド実行前に heredoc だけ実行
-- 複数実行するが、1 番右(最後)の in_fd がそのプロセスの in_fd になる (redirect も含め) 
-- 未対応
-  - bash は `||, &&` と `( )` の時で parse error を出すタイミングが違くて、parse error でも heredoc だけ実行したりする。
-
 <hr>
 
 ## expansion
@@ -158,11 +152,12 @@
 - `$` + `_` : `$_`に変換 (`$`+`無効なkey`;`$+++`などと同様)
 - quote で囲まれてる時の挙動、前後と結合してる時の挙動。
 - word splitting
-  - export, (declare) : key=value の kye だけ quote されてなかったら word split する
-  - それ以外 : quote されてなかったら word split する
+  - quote されてなかったら word split する
 - 未対応
   - `$$` : getpid() が使えないので
   - `$` + `word以外`
+  - word splitting
+    - export, (declare) : key=value の kye だけ quote されてなかったら word split する。key が展開されたものかそうでないかで挙動が変わる。 (余裕があったら対応)
 
 <hr>
 
@@ -173,10 +168,17 @@
 
 ## redirect
 - `<`: in
+- `<<` : heredoc
 - `>` : out
 - `>>` : append
+- 同プロセス内に複数ある時は 1 番右(最後)の fd がそのプロセスの in_fd, out_fd になる
 - 未対応
   - `1>in` や `2&>in` などの `n`>word
+
+## heredoc `<<` ([PR#202](https://github.com/habvi/42_minishell/pull/202#issue-1791760024))
+- parse error がなかったらコマンド実行前に heredoc だけ実行
+- 未対応
+  - bash は `||, &&` と `( )` の時で parse error を出すタイミングが違くて、parse error でも heredoc だけ実行したりする。
 
 ## subshell `()`
 - 環境変数を引き継いで子プロセスで実行
