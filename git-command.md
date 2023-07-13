@@ -29,6 +29,8 @@
 
 ## stash
 * https://codelikes.com/git-stash/
+* stashでコンフリクトしたとき：--ours .
+  - https://shirokurohitsuji.studio/2021/12/15/git-stash-conflict/
 
 
 <br>
