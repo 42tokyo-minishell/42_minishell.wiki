@@ -185,6 +185,7 @@
 ## subshell `()`
 - 環境変数を引き継いで子プロセスで実行
 - `( ( ) )` space 空けで subshell のネスト
+- 唯の`()`のネストはskipした`( (echo a) )` -> `(echo a)`
 
 ## search PATH
 - 環境変数 PATH の value を `:` 区切りで検索しに行く
