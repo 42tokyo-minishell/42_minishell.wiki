@@ -156,6 +156,8 @@
 - 未対応
   - `$$` : getpid() が使えないので
   - `$` + `word以外`
+  - `$'string'` : ANSI-C Quoting
+  - `$"string"` : Locale-Specific Translation
   - word splitting
     - export, (declare) : key=value の kye だけ quote されてなかったら word split する。key が展開されたものかそうでないかで挙動が変わる。 (余裕があったら対応)
 
