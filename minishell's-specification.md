@@ -155,7 +155,7 @@
   - quote されてなかったら word split する
 - wildcard (`*`)
   - current working directory の directory-name, file-name の中から pattern matching するものを ascii 順に sort して出力
-  - sort 順はロケールの違いによるもので、42VM の ubuntu の bash に合わせてはいない。ascii順。
+  - sort 順はロケールの設定の違いによるもので、42VM の ubuntu の bash に合わせてはいない。ascii順。
   - `*` は 0 byte 以上の任意の文字に置き換わる
   - 通常 : 隠しファイル以外が検索対象
   - `.*` : 隠しファイルのみ検索対象
@@ -166,8 +166,6 @@
   - `$"string"` : Locale-Specific Translation
   - word splitting
     - export, (declare) : key=value の kye だけ quote されてなかったら word split する。key が展開されたものかそうでないかで挙動が変わる。 (余裕があったら対応)
-  - wildcard
-    - sort のデフォルト順序が alphabet 順。設定で変えられる。
 
 <hr>
 
