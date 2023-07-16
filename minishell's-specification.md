@@ -32,11 +32,13 @@
 
 ### env ([PR #151](https://github.com/habvi/42_minishell/pull/151#issue-1767434414))
 - 引数なし : stdout environ `key=value\n` (value が NULL なら表示しない)
-- 引数あり : error
+- 引数あり : error ([PR #276](https://github.com/habvi/42_minishell/pull/276#issue-1806578325))
+  - invalid option (bash とパターンは同じ、error message は異なる)
+  - invalid argument (bash と異なる)
+- `--` : signify the end of the options
 - 未対応
-  - exit status 126,127 の違い(対応検討)
-- 検討中
-  - `--` : signify the end of the options
+  - option ではない引数がある時の挙動は要件外
+  - exit status 126,127
 
 ### exit ([PR #77](https://github.com/habvi/42_minishell/pull/77#issue-1730004526))
 - 引数なし
