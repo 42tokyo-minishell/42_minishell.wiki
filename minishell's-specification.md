@@ -155,6 +155,7 @@
   - quote されてなかったら word split する
 - wildcard (`*`)
   - current working directory の directory-name, file-name の中から pattern matching するものを ascii 順に sort して出力
+  - sort 順はロケールの違いによるもので、42VM の ubuntu の bash に合わせてはいない。ascii順。
   - `*` は 0 byte 以上の任意の文字に置き換わる
   - 通常 : 隠しファイル以外が検索対象
   - `.*` : 隠しファイルのみ検索対象
@@ -204,3 +205,6 @@
 - ft_abort() が呼ばれる。簡易的に exit(134) : 128+SIGABRT
 - 検討中
   - SIGABRT を送りたいが `getpid()` 使用禁止なので、linux のみ対応として `/proc/self/stat` を使って無理矢理作るかどうか。
+
+## ./minishell -i
+forced_interactive mode で起動
