@@ -194,6 +194,7 @@
 - 環境変数を引き継いで子プロセスで実行
 - `( ( ) )` space 空けで subshell のネスト
 - 唯の`()`のネストはskipした`( (echo a) )` -> `(echo a)`
+- こちらで設定した深さの上限を超えると SYNTAX ERROR で終了。(bash は 4998 くらい)
 
 ## search PATH
 - 環境変数 PATH の value を `:` 区切りで検索しに行く
