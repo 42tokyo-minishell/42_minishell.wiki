@@ -1,5 +1,5 @@
 ## builtin command
-### cd ([PR#190](https://github.com/habvi/42_minishell/pull/190#issue-1783726466))
+### cd ([PR#294](https://github.com/habvi/42_minishell/pull/294#issue-1810492285),[PR#190](https://github.com/habvi/42_minishell/pull/190#issue-1783726466))
 - option あり
   - error
 - option なし
