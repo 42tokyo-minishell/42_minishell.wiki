@@ -13,7 +13,7 @@
 - `/, //, ///, ////..`
 - permissionがない
 - currentが削除
-- CDPATH ([PR#216](https://github.com/habvi/42_minishell/pull/216#issuecomment-1628874995))
+- CDPATH ([PR#216](https://github.com/habvi/42_minishell/pull/216#issuecomment-1628874995), [PR#218](https://github.com/habvi/42_minishell/pull/218#issue-1796898002))
   - CDPATH が環境変数にあれば検索しにいく
   - なければ current を検索する
 - 未対応
