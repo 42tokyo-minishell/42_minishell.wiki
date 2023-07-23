@@ -20,8 +20,8 @@
   - `~` : HOME だが `/etc/passwd` に探しに行ってる(のは起動時だけ)。するならHOME展開。cd `~ + 何か`で bash がセグフォする…
   - PWD を set or unset した場合
     - `An absolute pathname of the current working directory. If an application sets or unsets the value of PWD, the behavior of pwd is unspecified. `
-    - [POSIX-PWD](https://pubs.opengroup.org/onlinepubs/9699919799/)
-    ですが、bash に合わせた
+    - [POSIX-PWD](https://pubs.opengroup.org/onlinepubs/9699919799/)  
+  ですが、bash に合わせた
   - `sh: 0: ` のエラー文は理由が不明だったので出力していない。
 
 ### echo ([PR #59](https://github.com/habvi/42_minishell/pull/59#issue-1727790466))
