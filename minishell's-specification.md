@@ -175,8 +175,7 @@
 
 ## pipe ([PR #48](https://github.com/habvi/42_minishell/pull/48#issue-1719245625))
 - 複数コマンドの独立実行
-- 未対応
-  - 先頭と末尾の `|` (要対応)
+- 先頭と末尾の `|` : syntax error
 
 ## redirect
 - `<`: in
