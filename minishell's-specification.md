@@ -208,5 +208,6 @@
 - 検討中
   - SIGABRT を送りたいが `getpid()` 使用禁止なので、linux のみ対応として `/proc/self/stat` を使って無理矢理作るかどうか。
 
-## ./minishell -i
-forced_interactive mode で起動
+## ./minishell
+- `-i` : forced_interactive mode で起動
+- `-t`
