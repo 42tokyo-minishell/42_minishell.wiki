@@ -109,7 +109,7 @@
   - OLDPWD が env にない
     - env に OLDPWD を set
 - 未対応
-  - `$_`
+  - `$_` : shell変数（`declare -p | grep _=`で見ると属性:`--`）のため
   - readonly などの`x`以外の属性
 
 <hr>
